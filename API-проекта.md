@@ -1,0 +1,1 @@
+*Спецификация REST API (OpenAPI / Swagger).*
